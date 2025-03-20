@@ -1,1 +1,1 @@
-litellm==1.42.12
+litellm==1.53.1.dev1
