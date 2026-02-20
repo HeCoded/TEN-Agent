@@ -1,2 +1,2 @@
-protobuf~=4.25.4
+protobuf~=6.33.5
 google==3.0.0
